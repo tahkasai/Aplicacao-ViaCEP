@@ -6,7 +6,7 @@ import java.net.http.HttpClient;
 import java.net.http.HttpRequest;
 import java.net.http.HttpResponse;
 
-public class ViaCep {
+public class ClientCep {
     private final HttpClient cliente = HttpClient.newHttpClient();
 
     public String buscarCEP(String cep) throws IOException, InterruptedException {
